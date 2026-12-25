@@ -1,9 +1,6 @@
 {
 	"compilerOptions": {
 		"allowJs": false,
-		"allowSyntheticDefaultImports": true,
-		"alwaysStrict": true,
-		"baseUrl": "./",
 		"checkJs": false,
 		"declaration": true,
 		"emitDecoratorMetadata": true,
@@ -14,7 +11,7 @@
 		"jsx": "react",
 		"lib": ["DOM", "ESNext"],
 		"module": "ESNext",
-		"moduleResolution": "Node",
+		"moduleResolution": "bundler",
 		"noEmit": false,
 		"noEmitHelpers": false,
 		"noEmitOnError": true,
@@ -22,17 +19,17 @@
 		"noImplicitAny": true,
 		"noImplicitReturns": true,
 		"noImplicitThis": true,
-		"noStrictGenericChecks": false,
 		"outDir": "./dist",
 		"pretty": true,
 		"removeComments": false,
+		"rootDir": "./src",
 		"sourceMap": true,
 		"strict": true,
 		"strictBindCallApply": true,
 		"strictFunctionTypes": true,
 		"strictPropertyInitialization": true,
 		"strictNullChecks": true,
-		"target": "ES5"
+		"target": "esnext"
 	},
 	"include": ["src/*.ts"],
 	"exclude": ["node_modules"]
